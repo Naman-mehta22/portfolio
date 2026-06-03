@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About – Naman Mehta</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--bg:#09090b;
+--surface:#111113;
+--accent:#22d3ee;
+--accent2:#818cf8;
+--text:#f4f4f5;
+--muted:#71717a;
+--border:#27272a;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:var(--bg);
+color:var(--text);
+}
+
+nav{
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(9,9,11,0.85);
+backdrop-filter:blur(12px);
+border-bottom:1px solid var(--border);
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 60px;
+height:64px;
+}
+
+.logo{
+font-family:'Syne',sans-serif;
+font-weight:800;
+font-size:1.3rem;
+color:var(--accent);
+text-decoration:none;
+}
+
+.nav-links{
+display:flex;
+gap:8px;
+}
+
+.nav-links a{
+color:var(--muted);
+text-decoration:none;
+font-size:0.9rem;
+padding:8px 18px;
+border-radius:8px;
+transition:0.2s;
+}
+
+.nav-links a:hover{
+color:var(--text);
+background:var(--surface);
+}
+
+.nav-links a.active{
+color:var(--accent);
+background:rgba(34,211,238,0.08);
+}
+
+.page-hero{
+padding:80px 60px 60px;
+max-width:1200px;
+margin:auto;
+}
+
+.page-hero .tag{
+font-size:0.75rem;
+letter-spacing:3px;
+text-transform:uppercase;
+color:var(--accent);
+}
+
+.page-hero h1{
+font-family:'Syne',sans-serif;
+font-size:3rem;
+font-weight:800;
+margin:12px 0 20px;
+}
+
+.page-hero p{
+color:var(--muted);
+font-size:1.05rem;
+line-height:1.8;
+max-width:650px;
+}
+
+.content{
+max-width:1200px;
+margin:auto;
+padding:0 60px 80px;
+display:grid;
+grid-template-columns:1.2fr 1fr;
+gap:60px;
+}
+
+.about-text h2{
+font-family:'Syne',sans-serif;
+font-size:1.4rem;
+margin-top:36px;
+margin-bottom:16px;
+color:var(--accent2);
+}
+
+.about-text h2:first-child{
+margin-top:0;
+}
+
+.about-text p{
+color:var(--muted);
+line-height:1.9;
+font-size:0.95rem;
+margin-bottom:16px;
+}
+
+.sidebar{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.info-card{
+background:var(--surface);
+border:1px solid var(--border);
+border-radius:16px;
+padding:28px;
+}
+
+.info-card h3{
+font-family:'Syne',sans-serif;
+margin-bottom:18px;
+}
+
+.info-row{
+display:flex;
+justify-content:space-between;
+padding:10px 0;
+border-bottom:1px solid var(--border);
+font-size:0.88rem;
+}
+
+.info-row:last-child{
+border-bottom:none;
+}
+
+.info-row span:first-child{
+color:var(--muted);
+}
+
+.skill-bar-wrap{
+margin-bottom:14px;
+}
+
+.skill-label{
+display:flex;
+justify-content:space-between;
+font-size:0.82rem;
+margin-bottom:7px;
+color:var(--muted);
+}
+
+.skill-label span:last-child{
+color:var(--accent);
+}
+
+.bar{
+height:6px;
+background:var(--border);
+border-radius:4px;
+overflow:hidden;
+}
+
+.bar-fill{
+height:100%;
+background:linear-gradient(90deg,var(--accent),var(--accent2));
+}
+
+footer{
+border-top:1px solid var(--border);
+text-align:center;
+padding:28px;
+color:var(--muted);
+}
+
+footer a{
+color:var(--accent);
+text-decoration:none;
+}
+
+@media(max-width:768px){
+
+nav{
+padding:0 20px;
+}
+
+.page-hero,
+.content{
+padding:40px 20px;
+}
+
+.content{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="home.html" class="logo">⚡ Naman Mehta</a>
+
+<div class="nav-links">
+<a href="home.html">Home</a>
+<a href="about.html" class="active">About</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+
+<div class="page-hero">
+<p class="tag">Get to know me</p>
+
+<h1>About Me</h1>
+
+<p>
+A passionate B.Tech student who enjoys building innovative solutions,
+exploring new technologies, and continuously growing as a software engineer.
+</p>
+</div>
+
+<div class="content">
+
+<div class="about-text">
+
+<h2>Who I Am</h2>
+
+<p>
+Hi, I'm <strong>Naman Mehta</strong>, a B.Tech student with a strong interest in
+software development, data science, artificial intelligence, and problem solving.
+I enjoy turning ideas into practical solutions through code and continuously
+improving my technical skills through projects, competitive programming,
+and hands-on learning.
+</p>
+
+<p>
+I am driven by curiosity and a desire to create meaningful technology.
+Whether it's building web applications, exploring machine learning concepts,
+or solving algorithmic challenges, I enjoy learning new technologies and
+applying them to real-world problems. My goal is to grow into a skilled
+engineer capable of developing innovative and impactful solutions.
+</p>
+
+<h2>Academic Performance</h2>
+
+<p><strong>Class 10 Percentage:</strong> 94%</p>
+
+<p><strong>Class 12 Percentage:</strong> 86%</p>
+
+<p><strong>Current CGPA:</strong> 8.92</p>
+
+<h2>Hobbies & Interests</h2>
+
+<p>
+Outside academics and coding, I enjoy cricket, science and technology,
+movies, web series, anime, and exploring new innovations in AI and software.
+I believe continuous learning and curiosity are the keys to personal and
+professional growth.
+</p>
+
+</div>
+
+<div class="sidebar">
+
+<div class="info-card">
+
+<h3>📋 Quick Info</h3>
+
+<div class="info-row">
+<span>Name</span>
+<span>Naman Mehta</span>
+</div>
+
+<div class="info-row">
+<span>Course</span>
+<span>B.Tech</span>
+</div>
+
+<div class="info-row">
+<span>CGPA</span>
+<span>8.92</span>
+</div>
+
+<div class="info-row">
+<span>Languages</span>
+<span>English, Hindi</span>
+</div>
+
+<div class="info-row">
+<span>Available</span>
+<span style="color:#22d3ee;">Open to Internships</span>
+</div>
+
+</div>
+
+<div class="info-card">
+
+<h3>⚡ Technical Skills</h3>
+
+<div class="skill-bar-wrap">
+<div class="skill-label">
+<span>HTML & CSS</span>
+<span>90%</span>
+</div>
+<div class="bar">
+<div class="bar-fill" style="width:90%"></div>
+</div>
+</div>
+
+<div class="skill-bar-wrap">
+<div class="skill-label">
+<span>JavaScript</span>
+<span>75%</span>
+</div>
+<div class="bar">
+<div class="bar-fill" style="width:75%"></div>
+</div>
+</div>
+
+<div class="skill-bar-wrap">
+<div class="skill-label">
+<span>Python</span>
+<span>80%</span>
+</div>
+<div class="bar">
+<div class="bar-fill" style="width:80%"></div>
+</div>
+</div>
+
+<div class="skill-bar-wrap">
+<div class="skill-label">
+<span>C / C++</span>
+<span>85%</span>
+</div>
+<div class="bar">
+<div class="bar-fill" style="width:85%"></div>
+</div>
+</div>
+
+<div class="skill-bar-wrap">
+<div class="skill-label">
+<span>Machine Learning</span>
+<span>70%</span>
+</div>
+<div class="bar">
+<div class="bar-fill" style="width:70%"></div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+&copy; 2026 Naman Mehta —
+<a href="home.html">Home</a> •
+<a href="about.html">About</a> •
+<a href="contact.html">Contact</a>
+</footer>
+
+</body>
+</html>
